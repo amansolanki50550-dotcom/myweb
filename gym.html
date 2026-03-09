@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EliteFit Gym</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:black;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+color:#ff3c00;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:16px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff3c00;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1550345332-09e3ac987658");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.btn{
+padding:12px 30px;
+background:#ff3c00;
+border:none;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* SECTION */
+
+.section{
+padding:80px 10%;
+text-align:center;
+}
+
+/* SERVICES */
+
+.services{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+background:#1c1c1c;
+padding:30px;
+width:250px;
+border-radius:10px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#ff3c00;
+}
+
+/* TRAINERS */
+
+.trainers{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.trainer{
+width:220px;
+background:#1c1c1c;
+border-radius:10px;
+overflow:hidden;
+}
+
+.trainer img{
+width:100%;
+}
+
+.trainer h4{
+margin:10px;
+}
+
+/* PRICING */
+
+.pricing{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.price{
+background:#1c1c1c;
+padding:35px;
+width:230px;
+border-radius:10px;
+}
+
+.price h2{
+color:#ff3c00;
+margin:10px 0;
+}
+
+/* FORM */
+
+input{
+padding:12px;
+width:260px;
+margin:10px;
+border:none;
+border-radius:6px;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+padding:20px;
+text-align:center;
+margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">EliteFit</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Trainers</a>
+<a href="#">Pricing</a>
+<a href="#">Join</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Train Hard Stay Strong</h1>
+<p>Your Transformation Starts Here</p>
+
+<button class="btn">Join Now</button>
+
+</section>
+
+<section class="section">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>💪 Weight Training</h3>
+<p>Build muscle with modern machines.</p>
+</div>
+
+<div class="card">
+<h3>🔥 Fat Loss</h3>
+<p>Special workout for fat burning.</p>
+</div>
+
+<div class="card">
+<h3>🧘 Yoga</h3>
+<p>Improve flexibility and reduce stress.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Our Trainers</h2>
+
+<div class="trainers">
+
+<div class="trainer">
+<img src="https://images.unsplash.com/photo-1594737625785-c40a6d53d99d">
+<h4>Rahul Singh</h4>
+<p>Strength Coach</p>
+</div>
+
+<div class="trainer">
+<img src="https://images.unsplash.com/photo-1605296867424-35fc25c9212a">
+<h4>Amit Verma</h4>
+<p>Fitness Trainer</p>
+</div>
+
+<div class="trainer">
+<img src="https://images.unsplash.com/photo-1609899537878-88d5ba429b64">
+<h4>Sneha Kapoor</h4>
+<p>Yoga Trainer</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Membership Plans</h2>
+
+<div class="pricing">
+
+<div class="price">
+<h3>Basic</h3>
+<h2>₹999</h2>
+<p>Gym Access</p>
+</div>
+
+<div class="price">
+<h3>Standard</h3>
+<h2>₹1499</h2>
+<p>Gym + Cardio</p>
+</div>
+
+<div class="price">
+<h3>Premium</h3>
+<h2>₹1999</h2>
+<p>All Access + Trainer</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Join Our Gym</h2>
+
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Email"><br>
+<input type="text" placeholder="Phone"><br>
+
+<button class="btn">Submit</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 EliteFit Gym</p>
+
+</footer>
+
+</body>
+</html>
